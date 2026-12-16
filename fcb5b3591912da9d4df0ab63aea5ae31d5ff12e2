@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "38739993_c5b909cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-16T18:48:17Z",
+      "side": 1,
+      "message": "This has been shipping in all our releases at this point, so I\u0027m merging it. It doesn\u0027t hurt more to have and it can be hopefully re-evaluated in 17-qpr2, as we\u0027ve been carrying this without debugging its issues for 3 versions.",
+      "revId": "fcb5b3591912da9d4df0ab63aea5ae31d5ff12e2",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
